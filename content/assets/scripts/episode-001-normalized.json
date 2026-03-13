@@ -1,0 +1,120 @@
+{
+  "id": "episode-001",
+  "title": "Cache or Not? The Tradeoff on AWS API Gateway",
+  "level": "A2-B1",
+  "topic": "Tradeoff of enabling Cache on AWS API Gateway",
+  "hosts": [
+    {
+      "name": "Lorena",
+      "role": "Frontend Software Engineer",
+      "style": "funny, friendly, curious, energetic, intelligent"
+    },
+    {
+      "name": "Yan",
+      "role": "Backend Engineer",
+      "style": "funny, plainspoken, practical, slightly ironic, humorous"
+    }
+  ],
+  "vocabulary": [
+    "cache",
+    "API Gateway",
+    "tradeoff"
+  ],
+  "segments": [
+    {
+      "type": "intro",
+      "speaker": "Lorena",
+      "text": "Hi everyone! Welcome to Tech Real English. I’m Lorena, your friendly frontend engineer, ready to dive into some cool tech talk."
+    },
+    {
+      "type": "intro",
+      "speaker": "Yan",
+      "text": "And I’m Yan, backend guy who likes to keep things simple and real. Today, let’s chat about using cache in AWS API Gateway."
+    },
+    {
+      "type": "situation",
+      "speaker": "Lorena",
+      "text": "Imagine your team is building an app with lots of API calls. The app is slow, and you think, \"Maybe caching will help!\" But there’s always a catch."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Lorena",
+      "text": "Hey Yan, I heard that enabling cache on AWS API Gateway can make our app faster. Should we turn it on?"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Yan",
+      "text": "Well, yes... but it depends. Cache stores data temporarily, so requests are faster. But caching costs money and can show old data."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Lorena",
+      "text": "Old data? Like yesterday's news in your feed?"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Yan",
+      "text": "Exactly! If your data changes fast, cache can give users stale info. It’s like serving leftovers instead of fresh food."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Lorena",
+      "text": "So, caching is great for speed but might not work for live updates. Got it. What about cost?"
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Yan",
+      "text": "AWS charges for cache size and requests. If traffic is low, cache might not be worth it. Like paying for a big car but driving it slow."
+    },
+    {
+      "type": "explanation",
+      "speaker": "Lorena",
+      "text": "So, caching is a tradeoff. You get faster response times but watch out for outdated info and extra costs."
+    },
+    {
+      "type": "explanation",
+      "speaker": "Yan",
+      "text": "Think of cache like a waiter remembering your order. It’s faster than repeating each time but if you change your mind, the waiter might bring the old dish."
+    },
+    {
+      "type": "expressions",
+      "speaker": "Lorena",
+      "text": "\"Cache hit,\" \"Cache miss,\" and \"Tradeoff\" are words you’ll hear a lot when talking about caching."
+    },
+    {
+      "type": "expressions",
+      "speaker": "Yan",
+      "text": "\"Cache hit\" means data is found in cache. \"Cache miss\" means you need to fetch fresh data. \"Tradeoff\" is balancing good and bad things."
+    },
+    {
+      "type": "funny",
+      "speaker": "Lorena",
+      "text": "Yan, I hope our next web app doesn’t serve stale memes because of caching!"
+    },
+    {
+      "type": "funny",
+      "speaker": "Yan",
+      "text": "If it does, just blame the cache. It’s the classic 'leftover bug.'"
+    },
+    {
+      "type": "recap",
+      "speaker": "Lorena",
+      "text": "Today: Cache helps speed but watch costs and old data. Use cache when data doesn’t change fast."
+    },
+    {
+      "type": "recap",
+      "speaker": "Yan",
+      "text": "Remember, every tech choice has a tradeoff. Caching is like a fast car—you enjoy the speed, but fuel costs add up."
+    },
+    {
+      "type": "closing",
+      "speaker": "Lorena",
+      "text": "Thanks for listening! Stay curious and keep coding in English with Tech Real English."
+    },
+    {
+      "type": "closing",
+      "speaker": "Yan",
+      "text": "See you next time. And remember—sometimes old data is just a cache miss away."
+    }
+  ]
+}

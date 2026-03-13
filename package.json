@@ -1,0 +1,27 @@
+{
+  "name": "tech-real-english",
+  "version": "1.0.0",
+  "description": "Podcast generator for Tech Real English",
+  "main": "index.js",
+  "scripts": {
+    "generate:episode": "tsx src/generateEpisode.ts",
+    "normalize:episode": "tsx src/normalizeEpisode.ts",
+    "generate:audio": "tsx src/generateAudio.ts",
+    "merge:audio": "tsx src/mergeAudio.ts",
+    "build:episode": "tsx src/buildEpisode.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "openai": "^6.27.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.4.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

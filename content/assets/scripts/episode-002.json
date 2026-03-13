@@ -1,0 +1,122 @@
+{
+  "id": "episode-002",
+  "title": "Code Review Talk",
+  "level": "A2-B1",
+  "topic": "Code review discussion",
+  "hosts": [
+    {
+      "name": "Lorena",
+      "role": "Frontend Software Engineer",
+      "style": "friendly, curious, energetic"
+    },
+    {
+      "name": "Yan",
+      "role": "Backend Engineer",
+      "style": "calm, practical, slightly ironic"
+    }
+  ],
+  "vocabulary": [
+    "code review",
+    "pull request",
+    "feedback",
+    "approve",
+    "request changes"
+  ],
+  "segments": [
+    {
+      "type": "intro",
+      "speaker": "Lorena",
+      "text": "Hi everyone! Welcome to Tech Real English. I’m Lorena, your friendly frontend engineer."
+    },
+    {
+      "type": "intro",
+      "speaker": "Yan",
+      "text": "And I’m Yan, backend guy here to keep things calm and simple."
+    },
+    {
+      "type": "intro",
+      "speaker": "Lorena",
+      "text": "Today, we talk about code reviews. It’s a big part of our work!"
+    },
+    {
+      "type": "situation",
+      "speaker": "Yan",
+      "text": "Imagine you just finished coding a feature. Now, you send your code in a pull request."
+    },
+    {
+      "type": "situation",
+      "speaker": "Lorena",
+      "text": "Your teammate reads your code and gives feedback. Sometimes, they ask you to change something."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Lorena",
+      "text": "Hey Yan, can you check my pull request? I think it’s ready."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Yan",
+      "text": "Sure, I will review it now. I might ask for some changes."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Lorena",
+      "text": "No problem! I want your feedback to make it better."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Yan",
+      "text": "I like your code, but please fix the variable names. They are confusing."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Lorena",
+      "text": "Good point! I will change them now."
+    },
+    {
+      "type": "dialogue",
+      "speaker": "Yan",
+      "text": "Great. After you fix it, I will approve the pull request."
+    },
+    {
+      "type": "explanation",
+      "speaker": "Lorena",
+      "text": "In code reviews, 'approve' means you agree the code is ready. 'Request changes' means it needs fixing."
+    },
+    {
+      "type": "explanation",
+      "speaker": "Yan",
+      "text": "And 'feedback' is advice or comments to improve the code."
+    },
+    {
+      "type": "expressions",
+      "speaker": "Lorena",
+      "text": "'Can you check my pull request?', 'I might ask for some changes', 'I will approve it' are useful phrases here."
+    },
+    {
+      "type": "funny",
+      "speaker": "Yan",
+      "text": "Sometimes code reviews feel like school reports. 'Needs improvement', but no summer vacation!"
+    },
+    {
+      "type": "recap",
+      "speaker": "Lorena",
+      "text": "So today we learned words and phrases for code reviews. Very common in tech jobs."
+    },
+    {
+      "type": "recap",
+      "speaker": "Yan",
+      "text": "Remember: review, feedback, approve, request changes. Use them at work."
+    },
+    {
+      "type": "closing",
+      "speaker": "Lorena",
+      "text": "Thanks for listening! Keep coding and speaking real English."
+    },
+    {
+      "type": "closing",
+      "speaker": "Yan",
+      "text": "See you next time on Tech Real English. Bye!"
+    }
+  ]
+}
